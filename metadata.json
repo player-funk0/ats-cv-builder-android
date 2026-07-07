@@ -1,0 +1,6 @@
+{
+  "name": "ATS CV Builder",
+  "description": "Create ATS-optimized CVs offline with smart keyword matchers, checklists, industry templates, and instant PDF exporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
